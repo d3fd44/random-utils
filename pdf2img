@@ -1,0 +1,3 @@
+#! /bin/bash
+
+magick -density 600 -quality 100 "$1" "$2"
